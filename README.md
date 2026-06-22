@@ -2,6 +2,8 @@
 
 Public-facing SDLC case study for the Freedom project.
 
+Live site: `https://built-cryptic.github.io/freedom-showcase/`
+
 ## Purpose
 
 This repo is intended to show a recruiter or hiring manager:
@@ -11,9 +13,14 @@ This repo is intended to show a recruiter or hiring manager:
 - where to find issues, branches, pull requests, and CI/CD runs
 - how the deployed app and the showcase connect
 
-## Planned GitHub Pages URL
+## GitHub Pages URL
 
 `https://built-cryptic.github.io/freedom-showcase/`
+
+## Related project
+
+- App repo: `https://github.com/Built-Cryptic/freedom-app`
+- Planned app URL: `https://freedom-app.vercel.app`
 
 ## Local structure
 
@@ -22,9 +29,6 @@ This repo is intended to show a recruiter or hiring manager:
 - `script.js`
 - `.github/workflows/deploy-pages.yml`
 
-## Publish steps
+## Deployment status
 
-1. Create the `freedom-showcase` repo under `Built-Cryptic`.
-2. Push this folder as the repo root.
-3. In GitHub, enable Pages and set the source to GitHub Actions.
-4. Confirm the deploy workflow succeeds on `main`.
+GitHub Pages is enabled and deployed from the workflow in `.github/workflows/deploy-pages.yml`.
