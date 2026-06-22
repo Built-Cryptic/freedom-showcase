@@ -1,6 +1,6 @@
-# Freedom Showcase
+# Freedom Fleet Showcase
 
-Public-facing SDLC case study for the Freedom project.
+Public-facing SDLC case study for the Freedom Fleet project.
 
 Live site: `https://built-cryptic.github.io/freedom-showcase/`
 
@@ -12,6 +12,8 @@ This repo is intended to show a recruiter or hiring manager:
 - what the delivery workflow looks like
 - where to find issues, branches, pull requests, and CI/CD runs
 - how the deployed app and the showcase connect
+
+The product framing is a fictional UAV status and command center dashboard rather than a generic operations app.
 
 ## GitHub Pages URL
 

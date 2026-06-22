@@ -3,15 +3,15 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Freedom | SDLC Showcase by Drew Johnson</title>
+    <title>Freedom Fleet | UAV Command Showcase by Drew Johnson</title>
     <meta
       name="description"
-      content="Freedom is a public SDLC showcase by Drew Johnson demonstrating backlog management, branching, pull requests, CI/CD, and cloud deployment."
+      content="Freedom Fleet is a public SDLC showcase by Drew Johnson built around a fictional UAV fleet command dashboard, with visible backlog, branching, PRs, CI/CD, and cloud deployment."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Rajdhani:wght@600;700&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
@@ -19,65 +19,66 @@
   <body>
     <div class="page-shell">
       <header class="topbar">
-        <a class="brand" href="#hero">Freedom</a>
+        <a class="brand" href="#hero">Freedom Fleet</a>
         <nav class="nav">
+          <a href="#mission">Mission</a>
           <a href="#process">Process</a>
           <a href="#delivery">Delivery</a>
           <a href="#artifacts">Artifacts</a>
-          <a href="#contact">Contact</a>
         </nav>
       </header>
 
       <main>
         <section class="hero" id="hero">
           <div class="hero-copy">
-            <p class="eyebrow">Public SDLC Showcase</p>
-            <h1>Professional software delivery, presented like a real product program.</h1>
+            <p class="eyebrow">UAV Command Case Study</p>
+            <h1>A fleet command dashboard delivered like a real operational program.</h1>
             <p class="hero-text">
-              Freedom is a hiring-facing case study by Drew Johnson that demonstrates how ideas move
-              from backlog to branch, through review, CI/CD, and into a live cloud deployment.
+              Freedom Fleet is a hiring-facing showcase by Drew Johnson. It frames backlog planning,
+              implementation, review, CI/CD, and cloud deployment around a fictional SaaS for
+              monitoring and coordinating drone and UAV missions from a centralized command surface.
             </p>
             <div class="hero-actions">
-              <a class="button button-primary" href="https://github.com/Built-Cryptic/freedom-showcase" target="_blank" rel="noreferrer">View Showcase Repo</a>
-              <a class="button button-secondary" href="https://github.com/Built-Cryptic/freedom-app" target="_blank" rel="noreferrer">View App Repo</a>
+              <a class="button button-primary" href="https://github.com/Built-Cryptic/freedom-showcase" target="_blank" rel="noreferrer">Showcase Repo</a>
+              <a class="button button-secondary" href="https://github.com/Built-Cryptic/freedom-app" target="_blank" rel="noreferrer">App Repo</a>
             </div>
           </div>
           <aside class="hero-panel">
             <div class="metric-card">
-              <span class="metric-label">Scope</span>
-              <strong>2 public repos</strong>
+              <span class="metric-label">Product Frame</span>
+              <strong>UAV Command Center</strong>
             </div>
             <div class="metric-card">
-              <span class="metric-label">Delivery Targets</span>
+              <span class="metric-label">Delivery Surface</span>
               <strong>GitHub Pages + Vercel</strong>
             </div>
             <div class="metric-card">
-              <span class="metric-label">Evidence</span>
+              <span class="metric-label">Proof</span>
               <strong>Issues, branches, PRs, CI/CD</strong>
             </div>
           </aside>
         </section>
 
-        <section class="story-grid">
+        <section class="story-grid" id="mission">
           <article class="story-card">
             <p class="story-label">Role</p>
             <h2>Drew Johnson</h2>
-            <p>Software Developer | Automation &amp; Product Systems</p>
+            <p>Software Developer | Automation, Systems, and Delivery Workflow</p>
           </article>
           <article class="story-card">
-            <p class="story-label">Positioning</p>
-            <h2>Professional, not theoretical.</h2>
+            <p class="story-label">Concept</p>
+            <h2>Freedom Fleet</h2>
             <p>
-              The project is designed to look credible in a hiring review, with documented decisions,
-              structured workflows, and deployment automation.
+              A fictional SaaS command dashboard for monitoring aircraft status, mission readiness,
+              operator tasking, telemetry, and operational risks across a UAV fleet.
             </p>
           </article>
           <article class="story-card">
-            <p class="story-label">Product</p>
-            <h2>Freedom Ops</h2>
+            <p class="story-label">Positioning</p>
+            <h2>Specific enough to feel real.</h2>
             <p>
-              A frontend SaaS operations dashboard used as the delivery target for backlog planning,
-              implementation, testing, and release automation.
+              Instead of a generic SaaS dashboard, the example now reads like a command-and-control
+              product with sharper product framing and stronger visual identity.
             </p>
           </article>
         </section>
@@ -85,52 +86,52 @@
         <section class="section" id="process">
           <div class="section-heading">
             <p class="eyebrow">Lifecycle</p>
-            <h2>How the SDLC is demonstrated</h2>
+            <h2>How the delivery workflow is demonstrated</h2>
           </div>
           <div class="timeline">
             <article class="timeline-card">
               <span>01</span>
-              <h3>Plan</h3>
-              <p>Project brief, roadmap, issue templates, and acceptance criteria establish a visible backlog.</p>
+              <h3>Define</h3>
+              <p>Product framing, roadmap notes, seeded issues, and acceptance criteria make the scope visible.</p>
             </article>
             <article class="timeline-card">
               <span>02</span>
               <h3>Build</h3>
-              <p>Features are split into named branches with scoped pull requests and professional documentation.</p>
+              <p>Feature work ships through named branches and scoped PRs instead of appearing all at once.</p>
             </article>
             <article class="timeline-card">
               <span>03</span>
               <h3>Verify</h3>
-              <p>GitHub Actions run install, lint, and production build checks for every proposed change.</p>
+              <p>GitHub Actions run lint and production build checks to validate each change before release.</p>
             </article>
             <article class="timeline-card">
               <span>04</span>
-              <h3>Release</h3>
-              <p>Mainline merges deploy the public showcase to GitHub Pages and the application to Vercel.</p>
+              <h3>Deploy</h3>
+              <p>Mainline updates publish the showcase to GitHub Pages and the app to Vercel as live evidence.</p>
             </article>
           </div>
         </section>
 
         <section class="section section-split" id="delivery">
           <div class="section-heading">
-            <p class="eyebrow">Delivery Surfaces</p>
-            <h2>Two repos, one consistent delivery story</h2>
+            <p class="eyebrow">Program Layout</p>
+            <h2>Two repos, one coherent proof trail</h2>
           </div>
           <div class="repo-grid">
             <article class="repo-card">
               <h3>freedom-showcase</h3>
               <ul>
-                <li>Public-facing case study for recruiters and hiring managers</li>
-                <li>Static HTML/CSS/JS deployed through GitHub Pages</li>
-                <li>Links to repo history, CI runs, issues, PRs, and app deployment</li>
+                <li>Public case-study site that explains the product framing and SDLC intent</li>
+                <li>Static HTML, CSS, and JavaScript deployed through GitHub Pages</li>
+                <li>Points reviewers toward the app repo, workflow history, and live deployment</li>
               </ul>
             </article>
             <article class="repo-card">
               <h3>freedom-app</h3>
               <ul>
-                <li>Frontend SaaS demo app built with React, Vite, and TypeScript</li>
-                <li>Acts as the feature-delivery target for the SDLC workflow</li>
-                <li>Configured for Vercel deployment and GitHub Actions validation</li>
+                <li>React, Vite, and TypeScript frontend for the fictional UAV command dashboard</li>
+                <li>Includes mission filters, operator tasking, telemetry, readiness, and risk surfaces</li>
+                <li>Validated with GitHub Actions and deployed through Vercel</li>
               </ul>
             </article>
           </div>
@@ -138,37 +139,37 @@
 
         <section class="section" id="artifacts">
           <div class="section-heading">
-            <p class="eyebrow">Artifacts</p>
-            <h2>What a reviewer should see in GitHub</h2>
+            <p class="eyebrow">Reviewer Cues</p>
+            <h2>What the GitHub history is meant to prove</h2>
           </div>
           <div class="artifact-grid">
             <article class="artifact-card">
-              <h3>Backlog and planning</h3>
-              <p>Issue templates, seeded issue list, milestone framing, and acceptance criteria.</p>
+              <h3>Backlog discipline</h3>
+              <p>Seeded issues, follow-up issues, and closed work show that the scope was tracked instead of implied.</p>
             </article>
             <article class="artifact-card">
-              <h3>Branch and PR hygiene</h3>
-              <p>Feature branches, pull request template, and a documented merge sequence.</p>
+              <h3>Branch-based iteration</h3>
+              <p>Merged PRs show the dashboard evolving through actual feature slices rather than a single drop.</p>
             </article>
             <article class="artifact-card">
-              <h3>Continuous integration</h3>
-              <p>Automated lint and production build validation on push and pull request events.</p>
+              <h3>Deployment readiness</h3>
+              <p>The app and showcase both have live deployment paths, with repo settings and secrets wired through.</p>
             </article>
             <article class="artifact-card">
-              <h3>Continuous deployment</h3>
-              <p>GitHub Pages workflow for the showcase and Vercel deployment workflow for the app.</p>
+              <h3>Product framing</h3>
+              <p>The retheme to a UAV fleet command center makes the example feel specific, legible, and memorable.</p>
             </article>
           </div>
         </section>
 
-        <section class="section cta-section" id="contact">
+        <section class="section cta-section">
           <div>
-            <p class="eyebrow">Next Step</p>
-            <h2>Publish the repos, seed the issues, and turn the process into visible proof.</h2>
+            <p class="eyebrow">Outcome</p>
+            <h2>A sharper portfolio example that shows both product taste and delivery execution.</h2>
           </div>
           <div class="cta-actions">
             <a class="button button-primary" href="https://github.com/Built-Cryptic" target="_blank" rel="noreferrer">GitHub Profile</a>
-            <a class="button button-secondary" href="mailto:hello@example.com">Replace With Real Email</a>
+            <a class="button button-secondary" href="https://freedom-app-bay.vercel.app" target="_blank" rel="noreferrer">Live App</a>
           </div>
         </section>
       </main>
