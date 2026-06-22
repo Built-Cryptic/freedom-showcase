@@ -10,7 +10,7 @@ const observer = new IntersectionObserver(
 )
 
 document
-  .querySelectorAll('.story-card, .timeline-card, .repo-card, .artifact-card, .section-heading, .hero-panel')
+  .querySelectorAll('.hero__card, .metric-card, .panel, .timeline-card, .repo-card, .artifact-card, .note-card')
   .forEach((element) => {
     element.classList.add('reveal')
     observer.observe(element)
