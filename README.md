@@ -20,7 +20,7 @@ This repo is intended to show a recruiter or hiring manager:
 ## Related project
 
 - App repo: `https://github.com/Built-Cryptic/freedom-app`
-- Planned app URL: `https://freedom-app.vercel.app`
+- Live app URL: `https://freedom-app-bay.vercel.app`
 
 ## Local structure
 
